@@ -2,6 +2,15 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
     <channel>
         <title>Inkling</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>ma, 22 kesäkuuta 2026 10:39:16 +0300</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>On-device, system-wide tab autocomplete for macOS.</p><h2>Features</h2><ul><li>System-wide ghost-text completions accepted with Tab</li><li>Fully on-device prediction with a local LLM (no network calls)</li><li>Short, cursor-anchored continuations that prefer silence over a wrong guess</li><li>App-aware insertion and overlay behavior</li><li>Private by default: clipboard, screen/OCR, and writing-history context are opt-in</li></ul>]]></description>
+            <enclosure url="https://github.com/laurikieksi/inkling-releases/releases/download/v1.0.0/Inkling.dmg" sparkle:edSignature="W3g5D3E7dWTWDCUz+KLEIUby2D3NQD+g7g+XJB/1JR7xi0s3patCTfnJG82loJun3oW+6dRKJcbwyqfopZWzAw==" length="13074067" type="application/octet-stream"/>
+        </item>
         <link>https://laurikieksi.github.io/inkling-releases/appcast.xml</link>
         <description>Most recent updates for Inkling.</description>
         <language>en</language>
