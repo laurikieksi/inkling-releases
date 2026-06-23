@@ -3,6 +3,15 @@
     <channel>
         <title>Inkling</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>ti, 23 kesäkuuta 2026 11:04:42 +0300</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>New Features</h2><p>No new features in this release.</p><h2>Bug Fixes</h2><p>No bug fixes in this release.</p>]]></description>
+            <enclosure url="https://github.com/laurikieksi/inkling-releases/releases/download/v1.1.0/Inkling.dmg" sparkle:edSignature="dTjSjv6wVe28F7rkOc8uqcU1Z8faMkFswpQTy/nyzI+4rJ6BQ77gLfnUfqfJuIrg4C9GBeWPZkQ+I0Hykb4hAQ==" length="13242513" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>ma, 22 kesäkuuta 2026 20:47:04 +0300</pubDate>
             <sparkle:version>2</sparkle:version>
